@@ -1,0 +1,4 @@
+.build/
+Likho.app/
+*.zip
+.DS_Store
